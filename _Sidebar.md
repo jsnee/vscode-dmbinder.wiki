@@ -8,6 +8,7 @@
     - [Pandoc](https://github.com/jsnee/vscode-dmbinder/wiki/Template-Engine:-Pandoc)
   - [Component Basics](https://github.com/jsnee/vscode-dmbinder/wiki/Templates-and-Components#component-basics)
   - [Component Auto-Generation](https://github.com/jsnee/vscode-dmbinder/wiki/Templates-and-Components#component-auto-generation)
+  - [Template and Component Example](https://github.com/jsnee/vscode-dmbinder/wiki/Template-and-Component-Example)
 - [PDF Rendering](https://github.com/jsnee/vscode-dmbinder/wiki/PDF-Rendering)
 - [Content Authoring Tools](https://github.com/jsnee/vscode-dmbinder/wiki/Content-Authoring-Tools)
   - [Content Generation](https://github.com/jsnee/vscode-dmbinder/wiki/Content-Generation)
