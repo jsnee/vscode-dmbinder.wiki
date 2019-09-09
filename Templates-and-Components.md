@@ -93,6 +93,8 @@ It is important to note that in the `YAML` file, the `templateItem` attribute is
 }
 ```
 
+![Inserting Component Using 'templateItem' Screenshot](/img/screenshots/insert-component-autopick-template.gif)
+
 ### Component Auto-Generation
 You can add a placeholder element into your documents that can be used to (re)generate your component items. If the setting `dmbinder.autogenerateOnRender` is enabled, the components will be regenerated when rendering any document to PDF (this will not actually update the source files, only the PDF files that are generated). To generate the component in the source, use the `dmbinder.component.autogenerate` command with the source you want processed opened and in the active/focused text editor.
 
