@@ -1,3 +1,6 @@
+Using Pandoc as a templating engine is deprecated, but still supported. In order to use Pandoc as your templating engine, you'll first need to install [Pandoc](https://pandoc.org) version 2.3 or greater.
+While it is officially supported, features introduced in the future may cause templating with Pandoc to break occasionally. If this happens, please log a bug through [GitHub](https://github.com/jsnee/vscode-dmbinder/issues).
+
 More information on how to format the data used in component files can be found in Pandoc's [Metadata Block](https://pandoc.org/MANUAL.html#extension-yaml_metadata_block) documentation.
 (Despite only having examples for `.yaml` metadata, Pandoc's [documentation](https://pandoc.org/MANUAL.html#option--metadata-file) does mention it supports `.json` data, as well)
 
