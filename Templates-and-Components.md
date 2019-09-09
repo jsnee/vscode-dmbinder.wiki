@@ -1,0 +1,93 @@
+You can create **component** files that contain data that can be easily inserted into your campaign documents.
+Component files can be either `.json` or `.yaml` files.
+
+## Template Basics
+Templates are Markdown, `.md` files that specify how to take the content in "component" files and generate markdown elements to be put into your campaign documents. Rather than having to remember the layout or style you have for your monster stat blocks or magic item cards, templates allow you to design the layout once and then insert them into your documents consistently and reusably.
+
+Currently, there are 3 supported templating engines: Mustache (the default), Handlebars, and Pandoc (requires [installation](https://pandoc.org)). However, Handlebars is essentially a "beefed" up version of Mustache, so there are really only two templating styles: Mustache and Handlebars (which use double curly braces, `{{value}}`) and Pandoc (which uses "$", `$value$`)
+
+### Template Metadata Options
+Template files can specify options to use when rendering components:
+- templateEngine: the templating engine to use instead of the default setting ("handlebars", "mustache", or "pandoc")
+  - Default: Whatever value is specified for `dmbinder.defaultTemplatingEngine`
+- escapeHtml (Handlebars and Mustache only): if set, will allow the templating engine to escape HTML content
+
+## Component Basics
+
+Component files are fairly simple. They simply contain named data attributes that can be used and reused to insert prebuilt snippets into your markdown formatted campaign documents.
+
+`.yaml` example:
+``` yaml
+# This is a comment
+singleAttribute: Single Value
+parentAttribute:
+  childAttribute: Nested Value
+  otherChild:
+    nestedAgain: Turtles all the way down
+listAttribute:
+  - Item 1
+  - Item 2
+  - Item 3
+complexList:
+  - itemTitle: Title 1
+    itemBody: Body 1
+    itemCoolAttribute: Cool Attribute 1
+    coolnessFactor: 1
+  - itemTitle: Title 2
+    itemBody: Body 2
+    itemCoolAttribute: Cool Attribute 2
+    coolnessFactor: 10
+```
+
+`.json` example:
+``` json
+{
+    "singleAttribute": "Single Value",
+    "parentAttribute": {
+        "childAttribute": "Nested Value",
+        "otherChild": {
+            "nestedAgain": "Turtles all the way down"
+        }
+    },
+    "listAttribute": [
+        "Item 1",
+        "Item 2",
+        "Item 3"
+    ],
+    "complexList": [
+        {
+            "itemTitle": "Title 1",
+            "itemBody": "Body 1",
+            "itemCoolAttribute": "Cool Attribute 1",
+            "coolnessFactor": 1
+        },
+        {
+            "itemTitle": "Title 2",
+            "itemBody": "Body 2",
+            "itemCoolAttribute": "Cool Attribute 2",
+            "coolnessFactor": 10
+        }
+    ]
+}
+```
+
+### Component Metadata Options
+Component files can specify options to use when being rendered:
+- templateItem: the name of the template file (leave off the `.md` extension) to use by default
+
+`.yaml` example:
+``` yaml
+---
+templateItem: name-of-template-file
+---
+name: dummyComponent
+```
+It is important to note that in the `YAML` file, the `templateItem` attribute is preceeded and proceeded by `---`, this is to separate this attribute from the actual component attributes. Unfortunately this syntax (sometimes called "front matter") isn't possible to separate from the rest of the data when using the `JSON` format, at least in any meaningful way.
+
+`.json` example:
+``` json
+{
+    "templateItem": "name-of-template-file",
+    "name": "dummyComponent"
+}
+```
