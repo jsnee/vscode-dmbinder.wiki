@@ -127,3 +127,15 @@ Output:
 Cool Dude is holding a Bag of Holding,a bedroll,rations (x7),7 gp.
 </dmb-autogen>
 ```
+
+### Inserting A Component
+
+You can insert a component by right clicking the component in the DMBinder view, unless specified in the component data, you will then be prompted to select the template to use to format the component data.
+
+#### Inserting vs. Building Component
+Selecting "Insert component" or using the command `dmbinder.component.insert`, inserts the formatted component at the cursor location of the currently opened document.
+
+Selecting "Build component" or using the command `dmbinder.component.build`, outputs the formatted component into a new document.
+
+Inserting a component example:
+![Inserting Component Screenshot](https://github.com/jsnee/vscode-dmbinder/blob/master/img/screenshots/insert-component.gif)
