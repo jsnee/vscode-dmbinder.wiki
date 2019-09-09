@@ -5,7 +5,7 @@ Component files can be either `.json` or `.yaml` files.
 Templates are Markdown, `.md` files that specify how to take the content in "component" files and generate markdown elements to be put into your campaign documents. Rather than having to remember the layout or style you have for your monster stat blocks or magic item cards, templates allow you to design the layout once and then insert them into your documents consistently and reusably.
 
 ### Templating Engines
-Currently, there are 3 supported templating engines: [Handlebars](Template-Engine:-Handlebars) (the default), [Mustache](Template-Engine:-Mustache), and [Pandoc](Template-Engine:-Pandoc) (requires [installation](https://pandoc.org)). However, Handlebars is essentially a "beefed" up version of Mustache, so there are really only two templating styles: Mustache and Handlebars (which use double curly braces, `{{value}}`) and Pandoc (which uses "$", `$value$`)
+Currently, there are 3 supported templating engines: [Handlebars](Template-Engine:-Handlebars) (the default), [Mustache](Template-Engine:-Mustache), and [Pandoc](/Template-Engine:-Pandoc) (requires [installation](https://pandoc.org)). However, Handlebars is essentially a "beefed" up version of Mustache, so there are really only two templating styles: Mustache and Handlebars (which use double curly braces, `{{value}}`) and Pandoc (which uses "$", `$value$`)
 
 ### Template Metadata Options
 Template files can specify options to use when rendering components:
