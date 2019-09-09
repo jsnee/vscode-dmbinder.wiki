@@ -92,3 +92,36 @@ It is important to note that in the `YAML` file, the `templateItem` attribute is
     "name": "dummyComponent"
 }
 ```
+
+### Component Auto-Generation
+You can add a placeholder element into your documents that can be used to (re)generate your component items. If the setting `dmbinder.autogenerateOnRender` is enabled, the components will be regenerated when rendering any document to PDF (this will not actually update the source files, only the PDF files that are generated). To generate the component in the source, use the `dmbinder.component.autogenerate` command with the source you want processed opened and in the active/focused text editor.
+
+Component (Cool-Dude.yaml):
+``` yaml
+name: Cool Dude
+inventory:
+  - a Bag of Holding
+  - a bedroll
+  - rations (x7)
+  - 7 gp
+```
+
+Template (cool-dude-template.md):
+``` markdown
+**Name:** {{name}}
+{{name}} is holding {{inventory}}.
+```
+
+Source
+``` markdown
+<dmb-autogen data-dmb-component="Cool-Dude" data-dmb-template="cool-dude-template"></dmb-autogen>
+```
+
+Output:
+``` markdown
+<dmb-autogen data-dmb-component="Cool-Dude" data-dmb-template="cool-dude-template">
+
+**Name:** Cool Dude
+Cool Dude is holding a Bag of Holding,a bedroll,rations (x7),7 gp.
+</dmb-autogen>
+```
