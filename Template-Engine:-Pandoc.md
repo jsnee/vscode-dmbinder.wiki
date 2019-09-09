@@ -2,7 +2,7 @@ More information on how to format the data used in component files can be found 
 (Despite only having examples for `.yaml` metadata, Pandoc's [documentation](https://pandoc.org/MANUAL.html#option--metadata-file) does mention it supports `.json` data, as well)
 
 #### NOTE:
-While there will continue to be support for templating using Pandoc, DMBinder is switching to [Handlebars](https://mustache.github.io) as the primary means of templating. This can be changed in the extension settings by changing `dmbinder.defaultTemplatingEngine`. This switch is for ease of use (no outside installations necessary) and due to some shortcomings of Pandoc's templating system.
+While there will continue to be support for templating using Pandoc, DMBinder is switching to [Handlebars](https://handlebarsjs.com/) as the primary means of templating. This can be changed in the extension settings by changing `dmbinder.defaultTemplatingEngine`. This switch is for ease of use (no outside installations necessary) and due to some shortcomings of Pandoc's templating system.
 
 #### Spell Block Template (Pandoc)
 Example:
