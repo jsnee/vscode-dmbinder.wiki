@@ -1,6 +1,6 @@
 Welcome to the vscode-dmbinder wiki!
 
-See [Changelog](CHANGELOG.md) for release notes.
+See [Changelog](https://github.com/jsnee/vscode-dmbinder/blob/master/CHANGELOG.md) for release notes.
 
 ## Features
 - DMBinder view that helps organize campaign documents
