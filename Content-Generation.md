@@ -9,7 +9,65 @@ There are currently 5 main types of content generators (there is *technically* a
 
 Configuration of your content generators are stored in JSON format in files that use the extension `.dmbgen.json`. These files (or a folder that contains these files) is added to your `campaign.json` file.
 
-There are three main parts of a `.dmbgen.json` file: the generator type, the generator values, and an optional list of additional generators referenced by the main generator. Subsequent generators are invoked by wrapping the name of the generator you want to call in curly braces, **{}**. An
+There are three main parts of a `.dmbgen.json` file: the generator type, the generator values, and an optional list of additional generators referenced by the main generator.
+
+Values of all but the Markov generators support a custom syntax for accomplishing complex text generation. Currently, the following features are supported:
+- Calling another (or the same) content generator and inserting its output into the current text.
+  - When invoking a content generator, saving its output to a context variable for later use.
+- Inserting the value of a context variable into the current text.
+- Making a custom dice roll to generate a number.
+
+#### Calling Another Generator
+Subsequent generators are invoked by wrapping the name of the generator you want to call in curly braces, `{generatorName}`. More on how to specify other generators [below](#referencing-other-generator-sources).
+
+#### Making a Dice Roll
+Making a custom dice roll is as simple as preceeding the roll with "{#" and proceeding it with "}", "{#2d6 + 4}".
+When using a **dice roll expression**, the following rules must be observed:
+- An "expression" is one or more "terms" separated by one of the supported mathematical operators: `+` (addition), `-` (subtraction), `*` (multiplication), or `/` (division).
+- A "term" is either a "dice roll" or an integer.
+- A "dice roll" term uses the "#d#" format, where the first "#" represents an integer for how many times to roll the die and the second represents the highest value on the die (i.e. "2d4" means "roll a 4-sided dice 2 times").
+- The first term *must* be a "dice roll" (i.e. "{#1d4 + 3}" is valid, but "{#3 + 1d4}" isn't valid).
+- The first term cannot have spaces in front of it (i.e."{# 1d4 + 3}" is not valid).
+- The first term, as well as any grouping of terms, may be nested in parentheses to specify order of operations (i.e "{#(1d4 + 3) * 2}").
+- There must be *exactly* 1 space between each of the terms (i.e. "{#1d4&nbsp;&nbsp;&nbsp;&nbsp;+&nbsp;&nbsp;&nbsp;&nbsp;3}" and "{#1d4+3}" are not valid).
+
+#### Utilizing Context Variables
+Context variables are values that are generated or otherwise specified that can be saved to use later in another generator or later in the same string.
+The variable name is specified after the generator name or dice roll, but before the closing curly brace and is preceeded by a colon, ":":
+- `{generatorName:variableName}`
+- `{#2d4 + 6:variableName}`
+
+In the examples above, the reference generator will be called or the dice roll calculated and the resulting value will be output as text, but also saved until the content generator finishes processing. If another generator expression is encountered with the same variable name, that expression will simply return the previously stored value (it will not call a referenced generator or calculate a dice roll). You may also specify *only* a variable name (it still needs to be preceeded by a colon and wrapped in curly braces) and it will return the stored variable, but if you specify a variable that hasn't been set yet, it will insert nothing and display a warning popup in the corner.
+
+**Example:**
+If you had the following generator configuration:
+```json
+{
+    "generatorType": "basic",
+    "values": [
+        "You find {#2d6 + 1:goldPieces} gp. John is jealous of your {:goldPieces} gold."
+    ]
+}
+```
+And the "dice roll" came to be 7, the output would be:
+```markdown
+You find 7 gp. John is jealous of your 7 gold.
+```
+
+**Note:**
+It is important to note that the generator expression will be evaluated left-to-right and expand as it goes. What this means is if you have a generator value like:
+```
+"{npcName} is the town's {npcProfession}"
+```
+And "npcName" had a value like:
+```
+"{npcFirstName} {npcLastName}"
+```
+The generator would work left-to-right and resolve "npcName" first, producing:
+```
+"{npcFirstName} {npcLastName} is the town's {npcProfession}"
+```
+Now, the first expression from the left is "npcFirstName", which would be resolved next.
 
 ### Content Generation: Basic
 The "basic" content generator is just that, basic. All it does is simply pick, at random, from a list of provided values.
