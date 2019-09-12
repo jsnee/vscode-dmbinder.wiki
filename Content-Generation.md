@@ -20,6 +20,9 @@ Values of all but the Markov generators support a custom syntax for accomplishin
 ### Calling Another Generator
 Subsequent generators are invoked by wrapping the name of the generator you want to call in curly braces, `{generatorName}`. More on how to specify other generators [below](#referencing-other-generator-sources).
 
+#### Calling Another Generator Multiple Times
+Generators can be called multiple times using a simple syntax, after the generator name, add the number of times you want to call it wrapped in angled brackets (`<` and `>`). You may optionally, provide some separator text to go between each time the generator is invoked, before the closing angle bracket (`>`) and prefixed with a pipe (`|`). For example: `{generatorName<2|, >}` will call "generatorName" 2 times and put a ", " in between each result.
+
 ### Utilizing Context Variables
 Context variables are values that are generated or otherwise specified that can be saved to use later in another generator or later in the same string.
 The variable name is specified after the generator name or dice roll, but before the closing curly brace and is preceeded by a colon, ":":
