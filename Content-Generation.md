@@ -95,6 +95,7 @@ The alignment indicator is one of the following:
 | `>` | Right-aligns the text (adds the fill to the left) |
 | `=` | Right-aligns the text, but places the positive/negative sign, if any, to the left of the fill (adds the fill between the sign and the number) |
 | `^` | Centers the text (adds the fill to either side of the number, starting with the right side) |
+
 If not specified, the output will be right-aligned by default.
 
 The minimum text width is a number that specifies the minimum number of characters to be in the output. If provided, the fill character will be added to the text, in the order determined by the alignment, until the number of characters matches the minimum width. If not specified, no fill characters will be added to the text (regardless of alignment or fill).
@@ -114,6 +115,7 @@ A sign indicator can be provided to specify how to indicate positive and negativ
 | `+` | Displays a sign for both positive (+) and negative (-) numbers |
 | `-` | Only display a sign for negative (-) numbers |
 | ` ` (space) | Displays a space (" ") for positive numbers and a minus sign (-) for negative numbers |
+
 If not specified, the negative-only (`-`) option is used.
 
 ##### Dice Roll Formatting: Alternate Form
@@ -156,6 +158,7 @@ The format type specifies the format to output the number:
 | `g` | General format (based on Python's "general format"; basically, it uses scientific notation for really big or really small numbers and fixed-point or integers for everything else) |
 | `G` | Uppercase general format |
 | `%` | Percent (multiplied by 100, followed by a percent sign, and otherwise treated as a fixed-point number) |
+
 If not specified, will default to `d`.
 ___
 **Example 1:**
