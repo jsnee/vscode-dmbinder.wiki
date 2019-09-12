@@ -88,6 +88,7 @@ Custom dice rolls made from within a generator can be specified a format to use 
 A fill character can be any character other than a curly brace (`{` or `}`). The fill character, when specified alongside alignment and width, is added to the formatted text, until the length of the text equals the specified width. If not specified, a single space ' ' is used as the default.
 
 The alignment indicator is one of the following:
+
 | Option | Description |
 |:------:|:----------- |
 | `<` | Left-aligns the text ( adds the fill to the right) |
@@ -107,6 +108,7 @@ If, say, a 4 was rolled, the example above would output: `0004`
 
 ##### Dice Roll Formatting: Positive/Negative Sign
 A sign indicator can be provided to specify how to indicate positive and negative numbers:
+
 | Option | Description |
 |:------:|:----------- |
 | `+` | Displays a sign for both positive (+) and negative (-) numbers |
@@ -137,6 +139,7 @@ The precision can be provided to indicate how many digits past the decimal to in
 
 ##### Dice Roll Formatting: Format Type
 The format type specifies the format to output the number:
+
 | Option | Description |
 |:------:|:----------- |
 | `b` | Binary (base 2) |
