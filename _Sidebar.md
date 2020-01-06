@@ -9,6 +9,7 @@
   - [Component Basics](https://github.com/jsnee/vscode-dmbinder/wiki/Templates-and-Components#component-basics)
   - [Component Auto-Generation](https://github.com/jsnee/vscode-dmbinder/wiki/Templates-and-Components#component-auto-generation)
   - [Template and Component Example](https://github.com/jsnee/vscode-dmbinder/wiki/Template-and-Component-Example)
+  - [Footnote: Custom JSON Schemas](https://github.com/jsnee/vscode-dmbinder/wiki/Footnote:-Custom-JSON-Schemas)
 - [PDF Rendering](https://github.com/jsnee/vscode-dmbinder/wiki/PDF-Rendering)
 - [Content Authoring Tools](https://github.com/jsnee/vscode-dmbinder/wiki/Content-Authoring-Tools)
   - [Content Generation](https://github.com/jsnee/vscode-dmbinder/wiki/Content-Generation)
@@ -23,4 +24,3 @@
   - [Dungeon Generator](https://github.com/jsnee/vscode-dmbinder/wiki/Dungeon-Generator)
   - [DMBinder Snippets](https://github.com/jsnee/vscode-dmbinder/wiki/Content-Authoring-Tools#dmbinder-snippets)
   - [Using the Yeoman Generator](https://github.com/jsnee/vscode-dmbinder/wiki/Content-Authoring-Tools#using-the-yeoman-generator)
-- [Footnote: Custom JSON Schemas](https://github.com/jsnee/vscode-dmbinder/wiki/Footnote:-Custom-JSON-Schemas)
