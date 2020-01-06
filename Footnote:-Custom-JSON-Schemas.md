@@ -16,7 +16,7 @@ VS Code's Intellisense will suggest and autocomplete names of attributes so you 
 ![Custom JSON Schema Enum Attribute Values Screenshot](https://github.com/jsnee/vscode-dmbinder/blob/master/img/screenshots/json-schema-enum-value.png)
 ![Custom JSON Schema RegEx Attribute Value Screenshot](https://github.com/jsnee/vscode-dmbinder/blob/master/img/screenshots/json-schema-regex.png)
 
-You can constrain the value of an attribute, by a list or a regular expression (as pictured above), making your content consistent instead of needing to remember if you put a space here or uppercased a word there, you can have VS Code enforce consistency for you!
+You can constrain the value of an attribute, by a list or a regular expression (as pictured above) among other things, making your content consistent instead of needing to remember if you put a space here or uppercased a word there, you can have VS Code enforce consistency for you!
 
 ## Getting Started with Custom JSON Schemas
 You can get started with some examples by using the [DMBinder Yeoman Generator](https://github.com/jsnee/vscode-dmbinder/wiki/Content-Authoring-Tools#using-the-yeoman-generator) or read up on JSON schema documentation [here](https://json-schema.org/understanding-json-schema/index.html)!
