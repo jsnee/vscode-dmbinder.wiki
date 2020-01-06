@@ -139,3 +139,6 @@ Selecting "Build component" or using the command `dmbinder.component.build`, out
 
 Inserting a component example:
 ![Inserting Component Screenshot](https://github.com/jsnee/vscode-dmbinder/blob/master/img/screenshots/insert-component.gif)
+
+### Note: Using Custom JSON Schemas
+Some components and templates can become increasingly complex, making it difficult to remember how to format certain component values or even which attributes a component has or which are required. You can use custom JSON schema definitions to help here (provided you're using the `.json` component format instead of the `.yaml` format). You can learn more in the [Custom JSON Schemas](https://github.com/jsnee/vscode-dmbinder/wiki/Footnote:-Custom-JSON-Schemas) footnote.
