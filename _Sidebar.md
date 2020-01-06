@@ -23,3 +23,4 @@
   - [Dungeon Generator](https://github.com/jsnee/vscode-dmbinder/wiki/Dungeon-Generator)
   - [DMBinder Snippets](https://github.com/jsnee/vscode-dmbinder/wiki/Content-Authoring-Tools#dmbinder-snippets)
   - [Using the Yeoman Generator](https://github.com/jsnee/vscode-dmbinder/wiki/Content-Authoring-Tools#using-the-yeoman-generator)
+- [Footnote: Custom JSON Schemas](https://github.com/jsnee/vscode-dmbinder/wiki/Footnote:-Custom-JSON-Schemas)
