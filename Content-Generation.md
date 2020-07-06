@@ -175,7 +175,7 @@ The sword you find is {#1d1 * {#1d4:toHit}[+]} to hit and worth {#{:toHit}d12 * 
 ```
 If a "2" is rolled for the "1d4" (causing 2 d12s to be rolled) and a "2" and "8" are rolled for the "2d12", the output will be:
 ```
-The sword you find is +2 to hit and worth 200 gp.
+The sword you find is +2 to hit and worth 100 gp.
 ```
 
 ## Content Generation: Basic
