@@ -9,6 +9,7 @@ See [Changelog](https://github.com/jsnee/vscode-dmbinder/blob/master/CHANGELOG.m
 - Randomly generate dungeon maps
 - Generation of content (like names, titles, locations, etc.) using randomized lists or Markov chains
 - Random generation of basic dungeon maps
+- On-the-fly generation of things like dice rolls, stat blocks and customizable strings (like names)
 
 ## Issues or Feature Requests
 Please submit any issues or new feature requests to [GitHub](https://github.com/jsnee/vscode-dmbinder/issues).
